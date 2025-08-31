@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #044676;
+    width: 100%;
+}
+.logo{
+    width: 40%;
+    text-align: center;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 10px;
+}
+.menu{
+    width: 60%;
+    text-align: center;
+}
+.menu ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 20px;
+}
+.menu ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+.menu ul li a:hover{
+    text-decoration: underline;
+}
+.hero_banner{
+    height: 500px;
+    background-color: #1C6EA4;
+    text-align: center;
+    padding: 150px;
+}
+.hero_banner h1{
+    color: white;
+    font-size: 50px;
+}
+.hero_banner p{
+    color: white;
+    font-size: 20px;
+    margin: 20px;
+}
+.hero_banner button{
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #044676;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.hero_banner button:hover{
+    background-color: #1C6EA4;
+    border: 1px solid white;
+}
+.about{
+    background-color: #33A1E0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: black;
+}
+.about_left{
+    width: 40%;
+    text-align: center;
+    padding: 30px;
+}
+.about_right{
+    width: 60%;
+    text-align: center;
+}
+.about_left h1{
+    font-size: 40px;
+    padding-bottom: 20px;
+}
+.about_left img{
+    width: 50%;
+    height: 80%;
+    border-radius: 10px;
+}
+.about_right p{
+    font-size: 25px;
+    padding: 20px;
+    text-align: justify;
+}
+.projects{
+    background-color: #1C6EA4;
+    width: 100%;
+    color: white;
+}
+.projects h1{
+    text-align: center;
+    font-size: 40px;
+    padding-top: 20px;
+    color: white;
+}
+.projects_list{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    text-align: center;
+}
+.projects_item img{
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+.projects_item h2{
+    font-size: 25px;
+    padding: 10px;
+}
+.contact{
+    background-color: #FFF9AF;
+    width: 100%;
+    padding: 60px;
+    text-align: center;
+    color: black;
+}
+.contact h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.contact form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+.contact input{
+    width: 50%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #000;
+    border-radius: 5px;
+}
+.contact textarea{
+    width: 50%;
+    height: 100px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    resize: none;
+}
+.contact button{
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #044676;
+    color: white;
+    border: 2px solid #044676;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.contact button:hover{
+    background-color: #FFF9AF;
+    border: 2px solid black;
+    color: black;
+}
+.footer{
+    background-color: #FFF9AF;
+    width: 100%;
+    text-align: center;
+    padding: 20px;
+    color: black;
+    border-top: 2px solid black;
+    font-size: 15px;
+    font-weight: bold;
+}
