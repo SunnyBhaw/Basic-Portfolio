@@ -37,10 +37,10 @@ It showcases my introduction, skills, projects, and contact details in a clean a
 
 ## 📂 Project Structure
 
-Basic-Portfolio/
-│── index.html # Main HTML file
-│── style.css # CSS file for styling
-│── README.md # Project documentation (this file)
+- Basic-Portfolio/
+- │── index.html # Main HTML file
+- │── style.css # CSS file for styling
+- │── README.md # Project documentation (this file)
 
 ---
 
